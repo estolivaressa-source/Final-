@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-yape-50: #FAF5FC;
+  --color-yape-100: #F3E8F9;
+  --color-yape-200: #E5CEF2;
+  --color-yape-300: #D0A7E8;
+  --color-yape-400: #B572DB;
+  --color-yape-500: #933EC5;
+  --color-yape-600: #742284;
+  --color-yape-700: #5E196C;
+  --color-yape-800: #491255;
+  --color-yape-900: #350B3E;
+
+  --color-yapeteal-400: #2DD4BF;
+  --color-yapeteal-500: #00BFA5;
+  --color-yapeteal-600: #009E88;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F5FA;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-full {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

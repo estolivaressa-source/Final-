@@ -1,0 +1,6 @@
+{
+  "name": "YAPE GUARD – Sistema Inteligente de Detección de Fraudes",
+  "description": "Prototipo web académico de sistema predictivo para la detección de anomalías y fraudes en transacciones de la billetera digital Yape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
